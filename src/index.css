@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg text-text-primary;
+  }
+}
+
+@layer components {
+  .display {
+    @apply text-5xl font-bold;
+  }
+  
+  .heading1 {
+    @apply text-4xl font-semibold;
+  }
+  
+  .body {
+    @apply text-base font-normal leading-7;
+  }
+  
+  .caption {
+    @apply text-sm font-light;
+  }
+}
